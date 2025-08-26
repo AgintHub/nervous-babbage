@@ -1,0 +1,86 @@
+dag_type: plain_text
+description: Create a script for a Garfield-style cartoon targeted at Russian cartographers.
+name: produce_cartoon_script_for_russian_cartographers
+nodes:
+  animate_and_narrate_cartoon:
+    agent: false
+    description: Combine the story, dialogue, and visual elements to create a completed
+      cartoon.
+    name: animate_and_narrate_cartoon
+    nodes_depended_on:
+    - create_dialogue_for_cartoon_characters
+    - design_scene_layouts_and_decor
+    - design_cartoon_moment_structure
+    nodes_dependent_on: []
+    prompt: Using the developed story, dialogue, and visual elements, combine them
+      to create a completed cartoon. Ensure the animation and narration align with
+      the script and setting.
+  create_dialogue_for_cartoon_characters:
+    agent: false
+    description: Develop the dialogue for the cartoon characters based on their profiles
+      and the cartoon's structure.
+    name: create_dialogue_for_cartoon_characters
+    nodes_depended_on:
+    - develop_character_profiles
+    nodes_dependent_on: []
+    prompt: Using the character profiles, develop the dialogue for the cartoon characters,
+      focusing on their unique personalities and traits.
+  create_joke_bank:
+    agent: false
+    description: Gather a collection of jokes and puns related to cartography.
+    name: create_joke_bank
+    nodes_depended_on:
+    - determine_cartoon_setting
+    nodes_dependent_on: []
+    prompt: Come up with a list of jokes and puns related to cartography that can
+      be used in the cartoon. Consider topics like map keys, grid systems, and geographic
+      features.
+  design_cartoon_moment_structure:
+    agent: false
+    description: Plan the structure of the cartoon, including the introduction, setup,
+      and punchline.
+    name: design_cartoon_moment_structure
+    nodes_depended_on:
+    - develop_character_profiles
+    nodes_dependent_on: []
+    prompt: Based on the character profiles and joke bank, plan the structure of the
+      cartoon, including the introduction, setup, and punchline. Ensure the joke or
+      punchline is well-integrated into the narrative.
+  design_scene_layouts_and_decor:
+    agent: false
+    description: Plan the visual elements of the cartoon, including the layout and
+      decoration of each scene.
+    name: design_scene_layouts_and_decor
+    nodes_depended_on:
+    - determine_cartoon_setting
+    nodes_dependent_on: []
+    prompt: Consider the cartoon setting and create scene layouts and decorations
+      that complement the story and characters.
+  determine_cartoon_setting:
+    agent: false
+    description: Decide on the theme and setting for the cartoon.
+    name: determine_cartoon_setting
+    nodes_depended_on: []
+    nodes_dependent_on: []
+    prompt: Imagine a Garfield-style cartoon setting that features Russian cartographers
+      as the main characters. What is the cartoon's theme, and where does it take
+      place?
+  develop_character_profiles:
+    agent: false
+    description: Create profiles for the main characters in the cartoon.
+    name: develop_character_profiles
+    nodes_depended_on:
+    - determine_cartoon_setting
+    nodes_dependent_on: []
+    prompt: Based on the cartoon setting, develop character profiles for the Russian
+      cartographers, including their backstories, motivations, and personalities.
+  review_and_edit_cartoon:
+    agent: false
+    description: Review the completed cartoon and make any necessary edits to refine
+      the story and visuals.
+    name: review_and_edit_cartoon
+    nodes_depended_on:
+    - animate_and_narrate_cartoon
+    nodes_dependent_on: []
+    prompt: Review the completed cartoon, paying attention to pacing, consistency,
+      and humor. Make any necessary edits to refine the story and visuals.
